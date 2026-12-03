@@ -6,6 +6,8 @@ Godot 4.7.2 制作的多旋翼飞行考试仿真程序，用于 CAAC 视距内�
 
 - **完整源码（含第三方素材）**：[FC100_CAAC_Sim_Source_1.0.0.zip](https://aka.doubaocdn.com/s/jldXLprr6k)  
   SHA-256：`8230F4CC7BB4D11543B0631C22D7243A18F4B97CD6DC97C16D15A6DC2191A821`
+- **纯代码包（不含大体积素材）**：[FC100_CAAC_Sim_Code_Only_1.0.0.zip](https://aka.doubaocdn.com/s/V3qt28Hsvf)  
+  SHA-256：`285F213D1D2CDE1ED65DECC7511609E26CCD6FB9C2AA6285F63C15277DC18DBD`
 - **Windows 安装包**：[FC100_CAAC_Sim_Setup_1.0.0.exe](https://aka.doubaocdn.com/s/1KDpF39LXC)  
   SHA-256：`CABDFFFA35EBA1628676C104F65F856783F02B140878A8032C73443EE5DEF892`
 
