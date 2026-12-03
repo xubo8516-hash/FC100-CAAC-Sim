@@ -29,12 +29,12 @@ Godot 4.7.2 制作的多旋翼飞行考试仿真程序，用于 CAAC 视距内�
 - 源码：用 Godot 4.7.2 打开 `sim/project.godot`；导出预设见 `sim/export_presets.cfg`。
 - 安装包使用 NSIS 3.11 构建；完整源码压缩包内包含工程、素材、README 与许可文件。
 
+## 仓库内容
+
+GitHub 网页内保留核心入口代码（项目配置和固定考位相机），完整脚本、场景、素材与导出配置请下载上方源码包；源码包是 `git archive` 快照，不含 `.git` 历史和本地开发工具。
+
 ## 许可
 
 - 代码、脚本、shader、项目配置：**MIT**，见 [LICENSE](LICENSE)。
 - `sim/assets` 中第三方模型、贴图、音频不自动适用 MIT；来源与再分发提示见 [ASSET_LICENSES.md](ASSET_LICENSES.md)。
 - 公开再分发或商用前，请自行确认 FC100 机体、锥桶、草地贴图、提示音频等素材的授权。
-
-## 说明
-
-本仓库 README 提供完整源码下载入口；源码压缩包是 `git archive` 快照，不含 `.git` 历史和本地开发工具。
